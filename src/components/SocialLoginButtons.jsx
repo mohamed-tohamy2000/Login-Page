@@ -5,7 +5,7 @@ import { AiFillApple } from "react-icons/ai";
 export default function SocialLoginButtons() {
   return (
     <div className="flex gap-2">
-      <button className="btn btn-primary h-12 flex-1 flex items-center gap-3 justify-evenly">
+      <button className="btn btn-primary h-12 w-60 flex items-center gap-3 justify-evenly">
         <FaGoogle />
         <span className="hidden sm:inline">Log in with Google</span>
       </button>
