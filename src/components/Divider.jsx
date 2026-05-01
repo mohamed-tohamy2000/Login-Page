@@ -1,10 +1,17 @@
 // components/Divider.jsx
+import { motion as Motion } from "motion/react";
+
 export default function Divider() {
   return (
-    <div className="flex items-center gap-2">
-      <hr className="flex w-1/4 border-gray-400 dark:border-gray-600" />
-      <span className="text-gray-500 dark:text-gray-400 text-sm">OR</span>
-      <hr className="flex-grow border-gray-400 dark:border-gray-600" />
-    </div>
+    <Motion.div
+      initial={{ opacity: 0, scaleX: 0.92 }}
+      animate={{ opacity: 1, scaleX: 1 }}
+      transition={{ delay: 0.42, duration: 0.4 }}
+      className="my-5 flex items-center gap-3"
+    >
+      <hr className="flex-1 border-slate-200 dark:border-white/10" />
+      <span className="text-xs font-semibold uppercase tracking-[0.22em] text-slate-400 dark:text-slate-500">OR</span>
+      <hr className="flex-1 border-slate-200 dark:border-white/10" />
+    </Motion.div>
   );
 }
